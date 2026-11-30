@@ -20,10 +20,10 @@ declared in `sysinfoapi.h`.
 > Scope: this sample **retrieves, parses, and prints** the report. It does not
 > perform remote attestation or verify the package's RSA-PSS signature.
 
-> **New here?**
-> [Patch or attack? Inside the Windows Secure Hotpatch Report](https://www.akashtrehan.com/secure-hotpatch-report/)
-> explains what the hotpatch report is, what it proves, what it doesn't, and
-> how security software should use it. This sample is the code behind it.
+> **New here?** The
+> [Windows Runtime Attestation Report series](https://www.akashtrehan.com/series/runtime-attestation/)
+> explains what the report is, why it exists, and how to use it. This sample
+> is the code behind it.
 
 ## Requirements
 
@@ -166,15 +166,21 @@ with no active hotpatches the report lists 0 images.
 
 ## Further reading
 
-A series of posts at [akashtrehan.com](https://www.akashtrehan.com) explains the
-concepts behind this sample.
+The [Windows Runtime Attestation Report series](https://www.akashtrehan.com/series/runtime-attestation/)
+at [akashtrehan.com](https://www.akashtrehan.com) explains the concepts behind
+this sample.
 
+- [Can you trust a hacked PC? An intro to Windows Runtime Attestation](https://www.akashtrehan.com/runtime-attestation-report-intro/)
+  — why security software can't trust what a compromised machine tells it, and
+  how the report gives it evidence a compromised kernel can't forge.
+- [What's in the package? Calling the Windows Runtime Attestation API](https://www.akashtrehan.com/runtime-attestation-report-api/)
+  — how to call `GetRuntimeAttestationReport`, and what's in the signed
+  package it returns, field by field.
 - [Patch or attack? Inside the Windows Secure Hotpatch Report](https://www.akashtrehan.com/secure-hotpatch-report/)
   — what a secure hotpatch looks like in memory, why it is indistinguishable
   from an inline hook at the byte level, and how the signed report settles it.
 
-More on the trust model, the package format, the driver report, and verifying
-the signature are on the way.
+More on the chain of trust and the driver report are on the way.
 
 ## License
 
