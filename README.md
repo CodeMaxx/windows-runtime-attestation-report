@@ -170,17 +170,21 @@ The [Windows Runtime Attestation Report series](https://www.akashtrehan.com/seri
 at [akashtrehan.com](https://www.akashtrehan.com) explains the concepts behind
 this sample.
 
-- [Can you trust a hacked PC? An intro to Windows Runtime Attestation](https://www.akashtrehan.com/runtime-attestation-report-intro/)
-  — why security software can't trust what a compromised machine tells it, and
-  how the report gives it evidence a compromised kernel can't forge.
-- [What's in the package? Calling the Windows Runtime Attestation API](https://www.akashtrehan.com/runtime-attestation-report-api/)
-  — how to call `GetRuntimeAttestationReport`, and what's in the signed
+- **[Can You Trust a Hacked PC? An Intro to Windows Runtime Attestation](https://www.akashtrehan.com/runtime-attestation-report-intro/).**
+  Why anti-cheat and security tools can't trust what a hacked PC tells them,
+  and how the Windows Runtime Attestation Report gives them evidence a
+  compromised kernel can't forge.
+- **[What's in the Package? Calling the Windows Runtime Attestation API](https://www.akashtrehan.com/runtime-attestation-report-api/).**
+  How to call the `GetRuntimeAttestationReport` API, and what's in the signed
   package it returns, field by field.
-- [Patch or attack? Inside the Windows Secure Hotpatch Report](https://www.akashtrehan.com/secure-hotpatch-report/)
-  — what a secure hotpatch looks like in memory, why it is indistinguishable
-  from an inline hook at the byte level, and how the signed report settles it.
+- **[The Chain of Trust behind Windows Runtime Attestation](https://www.akashtrehan.com/runtime-attestation-chain-of-trust/).**
+  How your server uses the TPM and the boot log to trust the Secure Kernel's
+  public key, and then verifies a Windows Runtime Attestation Report with it.
+- **[Patch or Attack? Inside the Windows Secure Hotpatch Report](https://www.akashtrehan.com/secure-hotpatch-report/).**
+  How to tell a legitimate Windows hotpatch from kernel tampering, using a
+  report signed in VTL1.
 
-More on the chain of trust and the driver report are on the way.
+A post on the Secure Driver Report is on the way.
 
 ## License
 
