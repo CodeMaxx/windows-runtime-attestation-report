@@ -92,7 +92,9 @@ The restore only has to run once. The executable lands in
 x64\Release\WindowsRuntimeAttestationReport.exe [--type driver|hotpatch|all]
 ```
 
-- **Windows 11 25H2 or later** for the driver report.
+- **Windows 11 25H2, OS build 26200.7705 or later** for the driver report
+  ([KB5074105](https://support.microsoft.com/help/5074105)). Earlier 25H2
+  builds do not support the API.
 - **Windows 11 Insider Preview build 29591.1000 or later** for the hotpatch
   report; earlier builds return `ERROR_INVALID_PARAMETER` for that type.
 - **VBS** enabled, plus **HVCI** for the driver report. Without HVCI that call
