@@ -29,7 +29,10 @@ declared in `sysinfoapi.h`.
 
 To **run**:
 
-- Windows 11 **25H2** or later for the *driver* report.
+- Windows 11 **25H2, OS build 26200.7705** or later for the *driver* report.
+  That build is the January 29, 2026 update,
+  [KB5074105](https://support.microsoft.com/help/5074105). Earlier 25H2 builds
+  do not support the API.
 - A Windows 11 **Insider Preview build 29591.1000** or later for the *hotpatch*
   report. Asking for it on an earlier build returns `ERROR_INVALID_PARAMETER`
   rather than an empty report.
